@@ -1,23 +1,15 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string left = "";
-        stack<char> st;
-        int i = 0;
+        string result = "";
 
-        while (i < s.size()) {
-            if (st.empty()) st.push(s[i]);
-            else if (((s[i]-'a'+1)%26+'a') == st.top() || ((s[i]-'a'-1+26)%26+'a') == st.top()) st.pop();
-            else st.push(s[i]);
-            i++;
+        for (char c : s) {
+            if (!result.empty() &&
+                (abs(c - result.back()) == 1 || abs(c - result.back()) == 25)) {
+                result.pop_back();
+            } else result.push_back(c);
         }
 
-        while (!st.empty()) {
-            left += st.top();
-            st.pop();
-        }
-
-        reverse(left.begin(), left.end());
-        return left;
+        return result;
     }
 };
