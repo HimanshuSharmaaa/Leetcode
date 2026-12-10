@@ -6,11 +6,15 @@ public:
         for(int i = 0; i < nums.size(); i++) mpp[nums[i]] = i;
 
         for(int i = 0; i < operations.size(); i++) {
-            if(mpp.find(operations[i][0]) != mpp.end()) {
-                nums[mpp[operations[i][0]]] = operations[i][1];
-                int idx = mpp[operations[i][0]];
-                mpp.erase(operations[i][0]);
-                mpp[operations[i][1]] = idx;
+            int oldVal = operations[i][0];
+            int newVal = operations[i][1];
+
+            if(mpp.find(oldVal) != mpp.end()) {
+                int idx = mpp[oldVal];
+
+                nums[idx] = newVal;
+                mpp.erase(oldVal);
+                mpp[newVal] = idx;
             }
         }
 
