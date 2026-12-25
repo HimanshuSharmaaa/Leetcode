@@ -443,6 +443,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -515,6 +516,7 @@
 | [0486-predict-the-winner](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1140-stone-game-ii) |
@@ -659,6 +661,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -685,6 +688,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/HimanshuSharmaaa/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
